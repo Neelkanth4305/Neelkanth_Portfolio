@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="emblemGrad" x1="12" y1="12" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="50%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#f472b6" />
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="52" stroke="url(#emblemGrad)" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 6" />
+  <ellipse cx="60" cy="60" rx="44" ry="18" transform="rotate(-24 60 60)" stroke="url(#emblemGrad)" stroke-width="2" />
+  <ellipse cx="60" cy="60" rx="44" ry="18" transform="rotate(28 60 60)" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5" />
+  <circle cx="60" cy="60" r="14" fill="url(#emblemGrad)" />
+</svg>

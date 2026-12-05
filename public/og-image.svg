@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <radialGradient id="bgGlow1" cx="25%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#05060f" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="bgGlow2" cx="78%" cy="68%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#05060f" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="50%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#f472b6" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#05060f" />
+  <rect width="1200" height="630" fill="url(#bgGlow1)" />
+  <rect width="1200" height="630" fill="url(#bgGlow2)" />
+  <g opacity="0.65">
+    <ellipse cx="860" cy="315" rx="260" ry="95" transform="rotate(-22 860 315)" stroke="url(#accentGrad)" stroke-width="2" />
+    <ellipse cx="860" cy="315" rx="190" ry="68" transform="rotate(18 860 315)" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.5" />
+    <circle cx="860" cy="315" r="56" fill="url(#accentGrad)" />
+    <circle cx="1055" cy="240" r="14" fill="#22d3ee" />
+    <circle cx="660" cy="370" r="11" fill="#f472b6" />
+    <circle cx="910" cy="435" r="9" fill="#a78bfa" />
+  </g>
+  <text x="90" y="235" fill="#22d3ee" font-family="monospace" font-size="22" letter-spacing="4">PROJECT GALAXY // PORTFOLIO</text>
+  <text x="90" y="325" fill="#ffffff" font-family="sans-serif" font-weight="700" font-size="66">Neelkanth Parekh</text>
+  <text x="90" y="390" fill="#cbd5e1" font-family="sans-serif" font-size="30">Full-Stack Developer • UI Engineer • Problem Solver</text>
+  <rect x="90" y="440" width="240" height="4" rx="2" fill="url(#accentGrad)" />
+</svg>
